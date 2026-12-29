@@ -1,0 +1,82 @@
+export enum RoleName {
+  OWNER = 'OWNER',
+  MANAGER = 'MANAGER',
+  SALES_STAFF = 'SALES_STAFF',
+  INVENTORY_STAFF = 'INVENTORY_STAFF',
+  ACCOUNTANT = 'ACCOUNTANT',
+  READ_ONLY = 'READ_ONLY',
+}
+
+export enum EntityStatus {
+  ACTIVE = 'ACTIVE',
+  INACTIVE = 'INACTIVE',
+}
+
+export enum PurchaseStatus {
+  DRAFT = 'DRAFT',
+  ORDERED = 'ORDERED',
+  PARTIALLY_RECEIVED = 'PARTIALLY_RECEIVED',
+  RECEIVED = 'RECEIVED',
+  CANCELLED = 'CANCELLED',
+}
+
+export enum PaymentStatus {
+  UNPAID = 'UNPAID',
+  PARTIAL = 'PARTIAL',
+  PAID = 'PAID',
+}
+
+export enum PaymentMethod {
+  CASH = 'CASH',
+  UPI = 'UPI',
+  CARD = 'CARD',
+  BANK_TRANSFER = 'BANK_TRANSFER',
+  CHEQUE = 'CHEQUE',
+}
+
+export enum PaymentDirection {
+  IN = 'IN',
+  OUT = 'OUT',
+}
+
+export enum SaleStatus {
+  DRAFT = 'DRAFT',
+  CONFIRMED = 'CONFIRMED',
+  PROCESSING = 'PROCESSING',
+  READY = 'READY',
+  SHIPPED = 'SHIPPED',
+  DELIVERED = 'DELIVERED',
+  CANCELLED = 'CANCELLED',
+  RETURNED = 'RETURNED',
+}
+
+export enum StockMovementType {
+  PURCHASE_RECEIPT = 'PURCHASE_RECEIPT',
+  SALE = 'SALE',
+  CUSTOMER_RETURN = 'CUSTOMER_RETURN',
+  SUPPLIER_RETURN = 'SUPPLIER_RETURN',
+  ADJUSTMENT = 'ADJUSTMENT',
+  DAMAGED = 'DAMAGED',
+  TRANSFER_IN = 'TRANSFER_IN',
+  TRANSFER_OUT = 'TRANSFER_OUT',
+}
+
+export enum ReturnDisposition {
+  RESTOCK = 'RESTOCK',
+  DAMAGED = 'DAMAGED',
+  EXCHANGE = 'EXCHANGE',
+  REFUND_ONLY = 'REFUND_ONLY',
+}
+
+export enum AccountType {
+  CASH = 'CASH',
+  BANK = 'BANK',
+  WALLET = 'WALLET',
+}
+
+export enum TransactionType {
+  INCOME = 'INCOME',
+  EXPENSE = 'EXPENSE',
+  TRANSFER = 'TRANSFER',
+  REFUND = 'REFUND',
+}
